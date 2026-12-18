@@ -1,0 +1,39 @@
+{
+  "name": "dspcraft",
+  "version": "1.0.0",
+  "description": "Interactive Digital Signal Processing, Filter Design, Pole-Zero Analysis & Spectral Workbench with TypeScript CLI",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/birthdates/dspcraft.git"
+  },
+  "bin": {
+    "dspcraft": "./dist-cli/cli/index.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && npm run build:cli",
+    "build:cli": "tsc -p tsconfig.cli.json",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "previews": "node --experimental-strip-types scripts/generate-previews.ts"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/coverage-v8": "^3.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^3.0.0"
+  }
+}
